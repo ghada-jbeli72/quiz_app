@@ -1,0 +1,16 @@
+#highScoresList {
+    list-style: none;
+    padding-left: 0rem;
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+.high-score {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: blue;
+}
+
+.high-score:hover {
+    transform: scale(1.025);
+}
